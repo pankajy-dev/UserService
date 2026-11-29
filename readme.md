@@ -27,6 +27,11 @@ UserService is a Spring Boot microservice for user registration, login, logout, 
 - Spring Kafka
 - Apache Maven
 
+OAuth2 client settings and authorization data use Jackson 3 serialization. Records written
+with the previous Jackson 2 configuration are not guaranteed to be compatible; when
+starting fresh, back up and replace existing OAuth2 client and authorization records.
+Clients must be registered again and existing authorizations and tokens will be invalidated.
+
 ## Requirements
 
 - JDK 17 or newer

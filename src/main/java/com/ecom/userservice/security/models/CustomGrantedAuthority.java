@@ -6,9 +6,10 @@ import org.springframework.security.core.GrantedAuthority;
 
 @JsonDeserialize
 public class CustomGrantedAuthority implements GrantedAuthority {
+
     /*
-    @Role.java of UserService is mapped with GrantedAuthority
-     */
+        @Role.java of UserService is mapped with GrantedAuthority
+         */
     private String authority;
 
     public CustomGrantedAuthority() {
